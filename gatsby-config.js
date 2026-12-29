@@ -154,6 +154,9 @@ module.exports = {
           `/footloot/**`,
           `/*/privacy/`,
           `/*/terms/`,
+          // 英語のページは 1 段深いので、上の 2 行では拾えない
+          `/*/en/privacy/`,
+          `/*/en/terms/`,
         ],
       },
     },
