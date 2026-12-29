@@ -9,7 +9,6 @@ import "../styles/policy.css"
 const Block = ({ block }) => {
   // 文字列にも link という古い関数があるので、先に文字列かどうかを見る
   if (typeof block === "string") return <p>{block}</p>
-  if (block.subheading) return <h3>{block.subheading}</h3>
   if (block.list) {
     return (
       <ul>
