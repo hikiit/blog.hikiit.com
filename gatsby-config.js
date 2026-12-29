@@ -145,8 +145,16 @@ module.exports = {
     {
       resolve: `gatsby-plugin-sitemap`,
       options: {
-        // Fundlog・探検日和（Footloot）の紹介ページは直リンク専用（一覧・サイトマップに載せない）
-        excludes: [`/fundlog/`, `/fundlog/**`, `/footloot/`, `/footloot/**`],
+        // Fundlog・探検日和（Footloot）の紹介ページと、競馬収支のプライバシーポリシーは
+        // 直リンク専用（一覧・サイトマップに載せない）
+        excludes: [
+          `/fundlog/`,
+          `/fundlog/**`,
+          `/footloot/`,
+          `/footloot/**`,
+          `/keibashushi/`,
+          `/keibashushi/**`,
+        ],
       },
     },
   ],
