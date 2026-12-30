@@ -79,7 +79,7 @@ export const tankenbiyoriTermsJa = {
       id: "cash-exchange",
       heading: "換金行為の禁止",
       body: [
-        "本サービス内で取得した一切のコンテンツまたは本仮想通貨については、手段の如何を問わず、以下の取引を一切禁止します。",
+        "本サービス内で取得した一切のコンテンツについては、手段の如何を問わず、以下の取引を一切禁止します。",
         {
           list: [
             "売買",
@@ -316,7 +316,7 @@ export const tankenbiyoriTermsEn = {
       id: "cash-exchange",
       heading: "Prohibition of Exchange for Cash",
       body: [
-        "The Users are prohibited from, by whatever means, conducting any of the following transactions with respect to any content or Virtual Currency acquired through the Services:",
+        "The Users are prohibited from, by whatever means, conducting any of the following transactions with respect to any content acquired through the Services:",
         {
           list: [
             "sales and Purchase",
