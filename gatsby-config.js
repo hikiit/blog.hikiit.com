@@ -1,3 +1,5 @@
+const { blogUrl, withSlash, blogAddress } = require(`./src/utils/blog-address`)
+
 module.exports = {
   siteMetadata: {
     title: `hikiit.com`,
@@ -74,7 +76,6 @@ module.exports = {
                 title
                 description
                 siteUrl
-                site_url: siteUrl
               }
             }
           }
@@ -86,7 +87,8 @@ module.exports = {
                 return Object.assign({}, node.frontmatter, {
                   description: node.excerpt,
                   date: node.frontmatter.date,
-                  url: site.siteMetadata.siteUrl + node.fields.slug,
+                  url: blogAddress(node.fields.slug),
+                  // 記事を見分ける印。変えると、読者に全部の記事が新着として出る
                   guid: site.siteMetadata.siteUrl + node.fields.slug,
                   custom_elements: [{ "content:encoded": node.html }],
                 })
@@ -113,6 +115,7 @@ module.exports = {
             `,
             output: "/rss.xml",
             title: "Gatsby Starter Blog RSS Feed",
+            site_url: blogUrl,
           },
         ],
       },
@@ -145,6 +148,13 @@ module.exports = {
     {
       resolve: `gatsby-plugin-sitemap`,
       options: {
+        // 載せるのは記事と一覧だけなので、記事の正式なアドレスにそろえる
+        resolveSiteUrl: () => blogUrl,
+        serialize: ({ path }) => ({
+          url: withSlash(path),
+          changefreq: `daily`,
+          priority: 0.7,
+        }),
         // Fundlog・探検日和（Footloot）の紹介ページと、各アプリのプライバシーポリシー・利用規約
         // （/keibashushi/privacy/ など）は直リンク専用（一覧・サイトマップに載せない）
         excludes: [
