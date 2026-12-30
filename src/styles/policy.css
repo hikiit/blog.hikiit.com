@@ -56,6 +56,16 @@
   color: #56616c;
 }
 
+.policy .policy-alt {
+  float: right;
+  margin: 0 0 0 16px;
+  font-size: 14px;
+}
+
+.policy-lead {
+  padding-top: 24px;
+}
+
 .policy-revisions {
   padding-top: 40px;
 }
