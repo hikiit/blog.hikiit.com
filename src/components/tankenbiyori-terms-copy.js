@@ -234,7 +234,7 @@ export const tankenbiyoriTermsJa = {
       ],
     },
   ],
-  revisions: ["2026年10月26日 制定"],
+  revisions: ["2026年10月26日 制定", "2026年12月30日 改定"],
 }
 
 export const tankenbiyoriTermsEn = {
@@ -472,5 +472,8 @@ export const tankenbiyoriTermsEn = {
       ],
     },
   ],
-  revisions: ["Established: October 26, 2026"],
+  revisions: [
+    "Established: October 26, 2026",
+    "Last revised: December 30, 2026",
+  ],
 }
